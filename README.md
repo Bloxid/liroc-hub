@@ -15,7 +15,7 @@ git push
 Raw file URL (works in executors/loadstrings):
 
 ```
-https://raw.githubusercontent.com/<your-username>/liroc-hub/main/<ScriptName>.lua
+https://raw.githubusercontent.com/Bloxid/liroc-hub/main/<ScriptName>.lua
 ```
 
-Replace `<your-username>` and `<ScriptName>.lua` after the repo is created.
+Replace `<ScriptName>.lua` with the file's name.
